@@ -1,4 +1,3 @@
-
 Below are a set of links, with brief descriptions, to static html versions of
 tutorials for the scripting interface to TVB. The first 
 set of "basic" tutorials are listed roughly in the order they should be read,
@@ -75,18 +74,18 @@ NOTE:
     simulations, this mostly revolves around defining a noise process and 
     selecting a noise function for a stochastic integration method.
 
-[Getting To Know Your Mesh Surface:](http://nbviewer.ipython.org/urls/raw.github.com/the-virtual-brain/scientific_library/trunk/tvb/simulator/doc/tutorials/Tutorial_Getting_To_Know_Your_Mesh_Surface/Tutorial_Getting_To_Know_Your_Mesh_Surface.ipynb)
+[Getting To Know Your Mesh Surface:](http://nbviewer.ipython.org/urls/raw.github.com/the-virtual-brain/scientific_library/trunk/tvb/simulator/doc/tutorials/Tutorial_Getting_To_Know_Your_Mesh_Surface/Tutorial_Getting_To_Know_Your_Surface_Mesh.ipynb)
     This tutorial covers some of the methods available for discovering the
     properties of a mesh surface, which are used in TVB to represent the folded
     cortical surface as well as the boundaries between skin, skull, and brain
     used in the computation of forward solutions to EEG and MEG.
 
-[Simulation Continuation:](http://nbviewer.ipython.org/urls/raw.github.com/the-virtual-brain/scientific_library/trunk/tvb/simulator/doc/tutorials/)
-    This tutorial covers the process of running a simulation, checking and 
+~~[Simulation Continuation:](http://nbviewer.ipython.org/urls/raw.github.com/the-virtual-brain/scientific_library/trunk/tvb/simulator/doc/tutorials/)~~
+    ~~This tutorial covers the process of running a simulation, checking and 
     potentially modifying its state, and then consistently continuing on from
-    where it stopped.
+    where it stopped.~~
 
-[Using Your Own Connectivity:](http://nbviewer.ipython.org/urls/raw.github.com/the-virtual-brain/scientific_library/trunk/tvb/simulator/doc/tutorials/Tutorial_Using_Your_Own_Connectivity/Tutorial_Using_Your_Own_Connectivity.ipynb)
+[Using Your Own Connectivity:](http://nbviewer.ipython.org/urls/raw.github.com/the-virtual-brain/scientific_library/trunk/tvb/simulator/doc/tutorials/Tutorial_Using_Your_Own_Connectivity/Tutorial_Using_Your_Own_Connectivty.ipynb)
     This tutorial covers the basics of importing non-default connectivity data
     and ways of manipulating and inspecting it.
     
@@ -112,5 +111,4 @@ NOTE:
     This tutorial explains how to model evoked reponses when stimulating the primary visual cortex (V1)
     with a rectangular pulse train. Two simulations are launched to produce resting state and 
     stimulation-driven activity. 
-
 
