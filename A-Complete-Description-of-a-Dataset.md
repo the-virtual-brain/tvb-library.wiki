@@ -250,7 +250,8 @@ connectomes of different resolution (eg, the connectomes presented in Hagmann
 
 **How is the Region Mapping obtained?**
 Good question! 
-#TODO: Add links to relevant documentation.
+
+TODO: Add links to relevant documentation.
 
 
 ### E) HEAD MODEL
