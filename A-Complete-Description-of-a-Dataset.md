@@ -32,13 +32,19 @@ A dataset should be made available on one single place (eg, through XNAT) to
 ensure traceability and if required for clinical/privacy reasons, restricted
 access.
 
-*Raw Structural Dataset* 
+NOTE: the following definitions are not definitive, if you come across with a better
+categorization, please let us know.
+
+**Raw Structural Dataset** 
   a collection of files describing a subject's head (eg, structural MRI AND DTI Data)
-*Structural Dataset* 
+
+**Structural Dataset** 
   (a collection of T1/T2 weighted MRIscans + DTI data + parcellation )
-*Minimal (Preprocessed) Structural Dataset* 
+
+**Minimal (Preprocessed) Structural Dataset** 
   (surface mesh, parcellation, region centres, region mapping, connectivity matrix)
-*Complete Structural Dataset* 
+
+**Complete Structural Dataset** 
   in addition to the structures mentioned above, head model surfaces and
   information about the units (areas, lengths, connectivity strengths). Info
   about the EEG/MEG/iEEG sensors if users wish to compare simulated data to
