@@ -503,18 +503,21 @@ Other datasets
                                     Hagmann
 --------------------------------------------------------------------------------
 What has been provided/shown : 
--A 998 ROIs connectome (weights + resampled distances)
--A mapping to the parcellated connectome of 66 regions.
--Label and anatomical names.
--Info about the coordinate system: Talaraich.
+
+* A 998 ROIs connectome (weights + resampled distances)
+* A mapping to the parcellated connectome of 66 regions.
+* Label and anatomical names.
+* Info about the coordinate system: Talaraich.
 
 What's missing:
--The parcellation mask file.
--The cortical surface. 
--The head model.
+
+* The parcellation mask file.
+* The cortical surface. 
+* The head model.
 
 Permissions:
--On request to the authors. 
+
+* On request to the authors. 
 
 --------------------------------------------------------------------------------
                             The Human Connectome Project
@@ -550,14 +553,16 @@ They do plan to make a (FieldTrip-compatible) head model available for each
 subject scanned using MEG.
 
 What they have:
--Almost everything: raw, minimally processed and processed data.
+
+* Almost everything: raw, minimally processed and processed data.
 
 What's missing:
--Preprocessed diffusion data (eg, fiber orientation, fiber tracts) and derived
+
+* Preprocessed diffusion data (eg, fiber orientation, fiber tracts) and derived
 structural connectomes and individual based parcellations.
 
 Permissions: 
-- available after agreeing with the privacy and sharing conditions. In principle,
+* available after agreeing with the privacy and sharing conditions. In principle,
 datasets can be distributed as long as we make users sign the terms required by
 the HCP. I would suggest, once the dense and some parcellated connectomes are
 available, to buy the connectome in a box and have a copy in a centralized
