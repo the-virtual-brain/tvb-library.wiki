@@ -569,38 +569,38 @@ available, to buy the connectome in a box and have a copy in a centralized
 storage server so TVB can read these data in.
 
 
-
 Brain-mapping softwares:
-- FreeSurfer
-- FSL
-- CIVET
-- CARET
-- CVTK/Conenctome Mapper
-- NIPY
-- MRTrix
-- Camino
+- [FreeSurfer](http://surfer.nmr.mgh.harvard.edu/)
+- [FSL](http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/)
+- [CIVET](http://www.bic.mni.mcgill.ca/ServicesSoftware/CIVET)
+- [CARET](http://brainvis.wustl.edu/wiki/index.php/Caret:About)
+- [The Human Connectome Toolkit (CMK)](http://cmtk.org/)
+- [NiPy](http://nipy.sourceforge.net/)
+- [MRtrix](http://www.brain.org.au/software/mrtrix/)
+- [CAmino](http://cmic.cs.ucl.ac.uk/camino/)
+- [BrainVisa](http://brainvisa.info/)
 
 MRI Processing/Analysis/Modeling platforms:
-- SPM
-- Fieldtrip
-- Brainstorm
+- [SPM](http://www.fil.ion.ucl.ac.uk/spm/)
+- [Fieldtrip](http://fieldtrip.fcdonders.nl/)
+- [Brainstorm](http://neuroimage.usc.edu/brainstorm/)
 
 Data exchange/db platforms:
-- The Human Connectome Project
-- XNAT
+- [The Human Connectome Project](http://www.humanconnectome.org/data/)
+- [XNAT](http://xnat.org/)
 
 
-Glossary
+**Glossary**
 Space Coordinate systems: 
 - MNI (we encourage to use this one)
 - Talaraich
 - ref: http://fieldtrip.fcdonders.nl/faq/how_are_the_different_head_and_mri_coordinate_systems_defined 
 
-Brain templates: In order to compare different brains, it is necessary to register them to a common space or template.  
-- MNI152 (distributed with spm)
-- FSL (Oxford)
+Atlases: In order to compare different brains, it is necessary to register them to a common space by using a template.  
+See http://fsl.fmrib.ox.ac.uk/fsl/fslwiki/Atlases
 
-Parcellations: 
+
+Structural Anatomical Parcellations: 
 - Kotter (macaque)
 - Broadmann
 - FSL AAL 90
@@ -614,5 +614,4 @@ Authors:
 + Stuart Knock
 + Paula Sanz-Leon
 + Petra Ritter
-
 
