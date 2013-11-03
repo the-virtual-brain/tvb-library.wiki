@@ -100,3 +100,29 @@ as a way of coordinating scientific discussions surrounding TVB, particularly
 between people of differing backgrounds (clinician, modeller).
 
 -------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------
+
+-------------------------------------------------------------------------------
+
+###More for the framework:
+
+#### TogetherJS: https://togetherjs.com/
+
+See https://hacks.mozilla.org/2013/10/introducing-togetherjs/
+
+TogetherJS is a free, open source Javascript library by Mozilla that adds 
+collaboration features and tools to your website. By adding TogetherJS to your
+site, your users can help each other out on a website in real time!
+
+-------------------------------------------------------------------------------
+
+#### WebCL: http://www.khronos.org/webcl/
+
+This is to OpenCL what webGL is to OpenGL. It is still only a draft standard, 
+however, it's worth keeping an eye on as seems to provide a good solution for 
+getting around the current bottleneck in webGL performance.
+
+Demo implementation (nokia): http://webcl.nokiaresearch.com/
+
+-------------------------------------------------------------------------------
