@@ -372,7 +372,7 @@ appreciated. If you see an error, please leave a comment or make corresponding
 modifications [please give proper references and argument your corrections].
 
 + The parcellation was chosen to be as homologous as possible between Macaque
-  and Human. Add reference KotterWanke/Gleb
+  and Human. (See the [scalable brain atlas interactive tool](http://scalablebrainatlas.incf.org/main/coronal3d.php?template=PHT00&plugin=CoCoMac))
 
 + Weights are primarily CoCoMac -- exceptions are colossal connections. These
   are DSI fibre bundle widths scaled to fill the 0-3 of CoCoMac.
