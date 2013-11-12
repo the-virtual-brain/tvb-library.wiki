@@ -126,3 +126,11 @@ getting around the current bottleneck in webGL performance.
 Demo implementation (nokia): http://webcl.nokiaresearch.com/
 
 -------------------------------------------------------------------------------
+
+#### SciDB-Py: http://www.paradigm4.com/scidb-py/
+
+SciDB-Py is an open-source high-performance Database. It runs on a cluster or on the cloud. 
+This DB is optimized for managing massive and multi-dimensional data. It also provides 
+support for sparse linear algebra operations.  
+
+-------------------------------------------------------------------------------
