@@ -86,7 +86,7 @@ Machine learning library built on Theano.
 
 -------------------------------------------------------------------------------
 
-### Wakari
+#### Wakari: https://www.wakari.io/ 
 
 A collaborative framework where custom Python environments can be configured
 and accessible through a web browser.  It has ssh access, which would enable
