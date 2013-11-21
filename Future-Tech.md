@@ -86,6 +86,28 @@ Machine learning library built on Theano.
 
 -------------------------------------------------------------------------------
 
+### Wakari
+
+A collaborative framework where custom Python environments can be configured
+and accessible thorugh a web browser.  It has ssh access, which would enable
+users to fork the scientific library code directly from the github repo. Had
+TVB project an account, scripts, ipython notebookas and even data could be
+shared. Programmers and scientists who wish to reproduce either simulations or
+analysis pipelines would just have to have login to their wakari accounts and
+re run the programs.
+
+Wakari's motivation: "Data should be shareable, and analysis should be
+repeatable. Reproducibility should extend beyond just code to include the
+runtime environment, configuration, and input data."
+
+They also provide the possibility to use Amazon S3 clusters if more computing
+power is required.
+
+To fully benefit of this environment, for instance for hosting for training
+courses, we should be aiming to make the scientific libraryavailable thorugh
+conda.
+
+-------------------------------------------------------------------------------
 
 #### Reasonwell: http://www.reasonwell.com/about
 
