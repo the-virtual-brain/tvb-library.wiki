@@ -114,25 +114,26 @@ NOTE:
 
 Modeling The Impact Of Structural Lesions:
 
-    * [Part I: Modeling Lesions](http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_I.ipynb)
+* [Part I: Modeling Lesions](http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_I.ipynb)
     
-    * [Part II: The Brain Network Model](http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_II.ipynb)
+* [Part II: The Brain Network Model](http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_II.ipynb)
     
-    * [Part III: Offline Analysis] (http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_III.ipynb)
+* [Part III: Offline Analysis] (http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_III.ipynb)
     
-    In this tutorial we aimed to:
-        + reproduce the results presented in [(Alstott et al. 2009)][alstott2009] using TVB aiming to
-          define a set of standardized lesion strategies for simulation studies of
-          Brain Network Models (BNMs);
+In this tutorial we aimed to:
 
-        + extend the original work by studying the role of conduction speed (i.e.,
-          time delays) on the healthy and lesioned networks;
++ reproduce the results presented in [(Alstott et al. 2009)][alstott2009] using TVB aiming to
+define a set of standardized lesion strategies for simulation studies of
+Brain Network Models (BNMs);
 
-        + systematically explore the impact of structural changes in the dynamics. 
-          In TVB architecture, structural connectivity is one parameter of a BNM; and
++ extend the original work by studying the role of conduction speed (i.e.,
+time delays) on the healthy and lesioned networks;
+
++ systematically explore the impact of structural changes in the dynamics. 
+In TVB architecture, structural connectivity is one parameter of a BNM; and
         
-        + to create a reproducible project, make it publicly available to improve 
-          the experience of the reviewers and readers. A folder with the [data] (https://www.dropbox.com/sh/44e8k1t8hpb1r9z/KO5YRW7_Pg) is included .
++ to create a reproducible project, make it publicly available to improve 
+the experience of the reviewers and readers. A folder with the [data] (https://www.dropbox.com/sh/44e8k1t8hpb1r9z/KO5YRW7_Pg) is included .
           
 [alstott2009]: http://www.ploscompbiol.org/article/info%3Adoi%2F10.1371%2Fjournal.pcbi.1000408
 
