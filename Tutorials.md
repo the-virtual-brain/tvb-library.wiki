@@ -112,7 +112,7 @@ NOTE:
     with a rectangular pulse train. Two simulations are launched to produce resting state and 
     stimulation-driven activity. 
 
-Modeling The Impact Of Structural Lesions:
+[Modeling The Impact Of Structural Lesions](http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_I.ipynb):
 
 * [Part I: Modeling Lesions](http://nbviewer.ipython.org/github/the-virtual-brain/scientific_library/blob/trunk/tvb/simulator/doc/tutorials/Tutorial_Modeling_The_Impact_Of_Structural_Lesions/Tutorial_Modeling_The_Impact_Of_Structural_Lesions_Part_I.ipynb)
     
