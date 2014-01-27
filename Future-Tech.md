@@ -17,6 +17,7 @@ Numba is an just-in-time specializing compiler which compiles annotated Python
 and NumPy code to LLVM (through decorators). Its goal is to seamlessly 
 integrate with the Python scientific software stack and produce optimized 
 native code, as well as integrate with native foreign languages.
+NOTE: Continuum Analytics is rewriting numba and in 2014 it'll be called FlyPy.
 
 -------------------------------------------------------------------------------
 
